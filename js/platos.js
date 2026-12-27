@@ -19,7 +19,7 @@ const D = [
     "Tilapia Frita con Yuca + Café",
     "S/ 20",
     "Sabor_de_casa/tilapia-frita.jpg",
-    "Tilapia frita acompañada de yuca y café pasado."
+    "Tilapia frita acompañada de yuca y café pasado.",
   ],
 
   // Caldos
@@ -49,7 +49,7 @@ const D = [
     "Caldo de Mondongo",
     "S/ 20",
     "caldo-de-mondongo.jpg",
-    "Tradicional caldo de mondongo, servido con papa, mote y hierbas aromáticas."
+    "Tradicional caldo de mondongo, servido con papa, mote y hierbas aromáticas.",
   ],
   // Jugos
   [
@@ -201,9 +201,8 @@ const D = [
     "Porción de pan 2 UND",
     "S/ 1",
     "pan.jpg",
-    "Pan cajamarquino fresco"
-  ]
-  ,
+    "Pan cajamarquino fresco",
+  ],
   // Entradas
   [
     "Entradas",
@@ -671,7 +670,7 @@ const D = [
     "Pisco Sour Copa",
     "S/ 15",
     "Ceviches_bar/sour.jpg",
-    "Cóctel emblemático del Perú, hecho con pisco, jugo de limón, jarabe de goma, clara de huevo y unas gotas de amargo de angostura"
+    "Cóctel emblemático del Perú, hecho con pisco, jugo de limón, jarabe de goma, clara de huevo y unas gotas de amargo de angostura",
   ],
   [
     "Tragos",
@@ -699,16 +698,15 @@ const D = [
     "Pisco Sour Maracuya",
     "S/ 15",
     "Ceviches_bar/Sour-Maracuya.jpg",
-    "Es una variante tropical del pisco sour peruano"
-  ]
-
+    "Es una variante tropical del pisco sour peruano",
+  ],
   // Guarniciones
   [
     "Guarniciones",
     "Arroz Blanco",
     "S/ 5",
     "arroz-blanco.jpg",
-    "Porción de arroz blanco recién preparado."
+    "Porción de arroz blanco recién preparado.",
   ],
   [
     "Guarniciones",
