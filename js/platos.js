@@ -3,14 +3,14 @@ const D = [
   [
     "Desayunos",
     "Chicharrón con Mote + Café",
-    "S/ 20",
+    "S/ 22",
     "Sabor_de_casa/chicharron-mote-cafe.jpg",
     "Crujiente chicharrón de cerdo acompañado de mote y café pasado.",
   ],
   [
     "Desayunos",
     "Trucha Frita con Yuca + Café",
-    "S/ 18",
+    "S/ 20",
     "Sabor_de_casa/trucha-frita-yuca-cafe.jpg",
     "Trucha frita acompañada de yuca sancochada y una taza de café pasado.",
   ],
@@ -19,32 +19,38 @@ const D = [
     "Tilapia Frita con Yuca + Café",
     "S/ 20",
     "Sabor_de_casa/tilapia-frita.jpg",
-    "Tilapia frita acompañada de yuca y café pasado.",
+    "Tilapia frita acompañada de yuca y café pasado."
   ],
 
   // Caldos
   [
     "Caldos",
     "Caldo Verde Cajamarquino",
-    "S/ 13",
+    "S/ 15",
     "caldo-verde.jpg",
     "Caldo de papa con paico y culantro, con huevo y quesillo fresco.",
   ],
   [
     "Caldos",
     "Caldo de Gallina",
-    "S/ 18",
+    "S/ 20",
     "caldo-gallina.jpg",
     "Reconfortante caldo de gallina criolla con fideos, papa, huevo y hierbas aromáticas.",
   ],
   [
     "Caldos",
-    "Caldo de Cabeza",
-    "S/ 20",
+    "Caldo de Cabeza de Carnero",
+    "S/ 26",
     "caldo-de-cabeza.jpg",
     "Tradicional caldo de cabeza de carnero, servido con papa, mote y hierbas aromáticas.",
   ],
-
+  [
+    "Caldos",
+    "Caldo de Mondongo",
+    "S/ 20",
+    "caldo-de-mondongo.jpg",
+    "Tradicional caldo de mondongo, servido con papa, mote y hierbas aromáticas."
+  ],
   // Jugos
   [
     "Jugos",
@@ -114,49 +120,49 @@ const D = [
   [
     "Sanduiches",
     "Sándwich de Chicharrón de Cerdo",
-    "S/ 10",
+    "S/ 12",
     "sandwich-chicharron.jpg",
     "Pan de hamburguesa relleno de chicharrón de cerdo, camote y salsa criolla.",
   ],
   [
     "Sanduiches",
     "Sándwich de Pollo",
-    "S/ 6",
+    "S/ 8",
     "sandwich-pollo.jpg",
     "Pan de hamburguesa con pollo deshilachado y mayonesa casera.",
   ],
   [
     "Sanduiches",
     "Sándwich de Chorizo",
-    "S/ 6",
+    "S/ 8",
     "sandwich-chorizo.jpg",
     "Pan de hamburguesa con chorizo artesanal a la plancha.",
   ],
   [
     "Sanduiches",
     "Sándwich de Salchicha",
-    "S/ 6",
+    "S/ 8",
     "sandwich-salchicha.jpg",
     "Pan de hamburguesa con salchicha dorada y preparada al momento.",
   ],
   [
     "Sanduiches",
     "Sándwich de Queso Suizo",
-    "S/ 4",
+    "S/ 6",
     "sandwich-queso-suizo.jpg",
     "Pan de hamburguesa con queso suizo fundido.",
   ],
   [
     "Sanduiches",
     "Sándwich de Queso Mantecoso",
-    "S/ 4",
+    "S/ 5",
     "sandwich-queso-mantecoso.jpg",
     "Pan de hamburguesa con tradicional queso mantecoso cajamarquino.",
   ],
   [
     "Sanduiches",
     "Sándwich de Huevo",
-    "S/ 4",
+    "S/ 5",
     "sandwich-huevo.jpg",
     "Pan de hamburguesa con huevo preparado al momento.",
   ],
@@ -179,7 +185,7 @@ const D = [
   [
     "Adicionales",
     "Huevo Frito",
-    "S/ 3",
+    "S/ 4",
     "huevo-frito.jpg",
     "Huevo frito preparado al momento, ideal como adicional para cualquier desayuno o plato.",
   ],
@@ -190,26 +196,33 @@ const D = [
     "huevo-revuelto.jpg",
     "Huevos revueltos cremosos preparados al instante.",
   ],
-
+  [
+    "Adicionles",
+    "Porción de pan 2 UND",
+    "S/ 1",
+    "pan.jpg",
+    "Pan cajamarquino fresco"
+  ]
+  ,
   // Entradas
   [
     "Entradas",
     "Humita",
-    "S/ 4",
+    "S/ 5",
     "humita.jpg",
     "Tradicional humita cajamarquina preparada con choclo fresco.",
   ],
   [
     "Entradas",
-    "Tamales",
-    "S/ 4",
+    "Tamal",
+    "S/ 5",
     "tamales.jpg",
     "Tamales caseros preparados con maíz y relleno tradicional.",
   ],
   [
     "Entradas",
     "Choclo con Queso",
-    "S/ 5",
+    "S/ 6",
     "Sabor_de_casa/choclo-queso.jpg",
     "Choclo cajamarquino acompañado de queso zuiso.",
   ],
@@ -232,7 +245,7 @@ const D = [
     "Ensalada Fresca",
     "S/ 6",
     "ensalada-fresca.jpg",
-    "Ensalada preparada con verduras frescas de temporada.",
+    "(Lechuga americana, pepinillo, zanahoria, tomate, palta, vinagreta)",
   ],
 
   // Platos típicos
@@ -288,7 +301,7 @@ const D = [
   [
     "Platos_Tipicos",
     "Arroz con Pato",
-    "S/ 25",
+    "S/ 28",
     "arroz-con-pato.jpg",
     "Arroz verde acompañado de una jugosa presa de pato.",
   ],
@@ -302,21 +315,21 @@ const D = [
   [
     "Platos_Tipicos",
     "Chicharrón con Mote",
-    "S/ 25",
+    "S/ 28",
     "chicharron.jpg",
     "Trozos de cerdo dorados en su propia grasa, servidos con mote y cancha.",
   ],
   [
     "Platos_Tipicos",
     "Trucha Frita",
-    "S/ 22",
+    "S/ 25",
     "trucha-frita.jpg",
     "Trucha fresca frita acompañada de arroz, papas doradas y ensalada fresca.",
   ],
   [
     "Platos_Tipicos",
     "Cecina Shilpida",
-    "S/ 26",
+    "S/ 32",
     "cecina-shilpida.jpg",
     "Tradicional cecina cajamarquina acompañada de yuca, mote y salsa criolla.",
   ],
@@ -334,61 +347,54 @@ const D = [
     "Milanesa a lo Pobre",
     "S/ 30",
     "milanesa-pobre.jpg",
-    "Milanesa de pollo con huevo frito, plátano, chorizo, arroz y papas fritas.",
+    "Milanesa de pollo con huevo frito, plátano, arroz y papas fritas.",
   ],
   [
     "Platos_a_la_carta",
     "Bistec Simple",
-    "S/ 25",
+    "S/ 28",
     "bistec-simple.jpg",
     "Jugoso bistec acompañado de arroz, papas fritas y ensalada.",
   ],
   [
     "Platos_a_la_carta",
     "Bistec a lo Pobre",
-    "S/ 27",
+    "S/ 30",
     "bistec-pobre.jpg",
-    "Bistec acompañado de huevo, plátano, arroz, chorizo y papas fritas.",
+    "Bistec acompañado de huevo, plátano, arroz, y papas fritas.",
   ],
   [
     "Platos_a_la_carta",
     "Lomo Saltado",
-    "S/ 25",
+    "S/ 28",
     "lomo-saltado.jpg",
     "Tradicional lomo saltado con carne, cebolla, tomate y papas fritas.",
   ],
   [
     "Platos_a_la_carta",
-    "Chuleta de Chancho",
-    "S/ 25",
-    "chuleta-chancho.jpg",
-    "Chuleta de cerdo dorada acompañada de arroz, papas fritas y ensalada.",
-  ],
-  [
-    "Platos_a_la_carta",
     "Tallarín Saltado de Pollo",
-    "S/ 26",
+    "S/ 28",
     "tallarin-saltado-pollo.jpg",
     "Tallarines salteados, con jugosos trozos de pollo y verduras frescas.",
   ],
   [
     "Platos_a_la_carta",
     "Tallarín Saltado de Carne",
-    "S/ 28",
+    "S/ 30",
     "tallarin-saltado-carne.jpg",
     "Tallarines salteados con jugosa carne de res y verduras frescas.",
   ],
   [
     "Platos_a_la_carta",
     "Arroz a la Cubana",
-    "S/ 16",
+    "S/ 15",
     "arroz-cubana.jpg",
     "Arroz blanco acompañado de huevo frito, plátano maduro y papas fritas.",
   ],
   [
     "Platos_a_la_carta",
     "Chaufa de Pollo",
-    "S/ 20",
+    "S/ 22",
     "chaufa-pollo.jpg",
     "Arroz chaufa preparado con pollo, huevo y verduras salteadas.",
   ],
@@ -605,7 +611,7 @@ const D = [
   [
     "Bebidas_Calientes",
     "Café con Leche",
-    "S/ 6",
+    "S/ 8",
     "cafe-leche.jpg",
     "Café pasado mezclado con leche fresca caliente.",
   ],
@@ -662,6 +668,13 @@ const D = [
   ],
   [
     "Tragos",
+    "Pisco Sour Copa",
+    "S/ 15",
+    "Ceviches_bar/sour.jpg",
+    "Cóctel emblemático del Perú, hecho con pisco, jugo de limón, jarabe de goma, clara de huevo y unas gotas de amargo de angostura"
+  ],
+  [
+    "Tragos",
     "Chilcanos",
     "S/ 25",
     "Ceviches_bar/chilcanos.jpg",
@@ -681,6 +694,13 @@ const D = [
     "Ceviches_bar/algarrobina.jpg",
     "Cóctel cremoso de pisco, algarrobina y leche evaporada.",
   ],
+  [
+    "Tragos",
+    "Pisco Sour Maracuya",
+    "S/ 15",
+    "Ceviches_bar/Sour-Maracuya.jpg",
+    "Es una variante tropical del pisco sour peruano"
+  ]
 
   // Guarniciones
   [
@@ -688,7 +708,7 @@ const D = [
     "Arroz Blanco",
     "S/ 5",
     "arroz-blanco.jpg",
-    "Porción de arroz blanco recién preparado.",
+    "Porción de arroz blanco recién preparado."
   ],
   [
     "Guarniciones",
@@ -700,46 +720,60 @@ const D = [
   [
     "Guarniciones",
     "Arroz de Trigo",
-    "S/ 6",
+    "S/ 5",
     "arroz-trigo.jpg",
     "Tradicional arroz de trigo, preparado y servido como acompañamiento para tus platos favoritos.",
+  ],
+  [
+    "Guarniciones",
+    "Papa Picante",
+    "S/ 5",
+    "papa-picante.jpg",
+    "Papa adresada con ají amarillo y cebolla.",
   ],
 
   // Dietas
   [
     "Dietas",
     "Pollo a la Plancha",
-    "S/ 25",
+    "S/ 27",
     "pollo-plancha.jpg",
     "Pechuga de pollo a la plancha acompañada de ensalada fresca.",
   ],
   [
     "Dietas",
     "Trucha al Vapor",
-    "S/ 25",
+    "S/ 26",
     "trucha-vapor.jpg",
     "Trucha cocida al vapor con verduras frescas.",
+  ],
+  [
+    "Dietas",
+    "Trucha a la plancha",
+    "S/ 28",
+    "trucha-plancha.jpg",
+    "Trucha a la plancha con piel crocante y carne jugosa.",
   ],
 
   // Postres
   [
     "Postres",
     "Quesillo con Miel",
-    "S/ 5",
+    "S/ 6",
     "quesillo-miel.jpg",
     "Tradicional quesillo cajamarquino acompañado de miel de caña.",
   ],
   [
     "Postres",
     "Ensalada de Frutas",
-    "S/ 6",
+    "S/ 8",
     "ensalada-frutas.jpg",
     "Combinación de frutas frescas de temporada.",
   ],
   [
     "Postres",
     "Gelatina",
-    "S/ 3",
+    "S/ 4",
     "gelatina.jpg",
     "Gelatina de sabores servida fría.",
   ],
@@ -762,7 +796,7 @@ const D = [
   [
     "Bebidas_frias",
     "Limonada (1 Litro)",
-    "S/ 18",
+    "S/ 16",
     "limonada-litro.jpg",
     "Limonada natural preparada con limones frescos.",
   ],
