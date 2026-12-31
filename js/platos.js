@@ -300,7 +300,7 @@ const D = [
   [
     "Platos_Tipicos",
     "Arroz con Pato",
-    "S/ 28",
+    "S/ 30",
     "arroz-con-pato.jpg",
     "Arroz verde acompañado de una jugosa presa de pato.",
   ],
