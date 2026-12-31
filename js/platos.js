@@ -1,4 +1,4 @@
-const D = [
+niconst D = [
   // Desayunos
   [
     "Desayunos",
@@ -286,16 +286,23 @@ const D = [
   [
     "Platos_Tipicos",
     "1 Cuy Estofado",
-    "S/ 10p",
+    "S/ 100",
     "entero-cuy-estofado.png",
     "Un cuy entero cocido lentamente en un delicioso aderezo tradicional.",
   ],
   [
     "Platos_Tipicos",
     "Pato a la Cerveza",
-    "S/ 25",
+    "S/ 28",
     "pato-cerveza.jpg",
     "Jugoso pato cocinado lentamente en cerveza negra y especias.",
+  ],
+  [
+    "Platos_Tipicos",
+    "Lomo a lo Pobre",
+    "S/ 32",
+    "lomo-a-lo-pobre.jpg",
+    "Delicioso lomo de res acompañado de arroz, papas fritas, plátano frito y huevo frito.",
   ],
   [
     "Platos_Tipicos",
