@@ -12,7 +12,7 @@ const D = [
     "Trucha Frita con Yuca + Café",
     "S/ 20",
     "Sabor_de_casa/trucha-frita-yuca-cafe.jpg",
-    "Trucha frita acompañada de yuca sancochada y una taza de café pasado.",
+    "Trucha frita acompañada de yuca dorada y una taza de café pasado.",
   ],
   [
     "Desayunos",
@@ -50,6 +50,13 @@ const D = [
     "S/ 20",
     "caldo-de-mondongo.jpg",
     "Tradicional caldo de mondongo, servido con papa, mote y hierbas aromáticas.",
+  ],
+  [
+    "Caldos",
+    "Shambar con Tocino",
+    "S/ 18",
+    "shambar-con-tocino.jpg",
+    "Tradicional sopa de shambar preparada con menestras, trigo y acompañada de trozos de tocino.",
   ],
   // Jugos
   [
@@ -191,13 +198,20 @@ const D = [
   ],
   [
     "Adicionales",
+    "Huevos sancochados",
+    "S/ 2",
+    "huevos-sancochados.jpg",
+    "Huevos sancochados preparados al momento.",
+  ],
+  [
+    "Adicionales",
     "Huevo Revuelto",
     "S/ 6",
     "huevo-revuelto.jpg",
     "Huevos revueltos cremosos preparados al instante.",
   ],
   [
-    "Adicionles",
+    "Adicionales",
     "Porción de pan 2 UND",
     "S/ 1",
     "pan.jpg",
@@ -337,7 +351,14 @@ const D = [
     "Cecina Shilpida",
     "S/ 30",
     "cecina-shilpida.jpg",
-    "Tradicional cecina cajamarquina acompañada de yuca, mote y salsa criolla.",
+    "Tradicional cecina cajamarquina acompañada de mote y salsa criolla.",
+  ],
+  [
+    "Platos_Tipicos",
+    "Cecina Frita",
+    "S/ 30",
+    "cecina-frita.jpg",
+    "Deliciosa cecina frita acompañada de ensalada fresca aparte, papas fritas y arroz blanco.",
   ],
 
   // Platos a la carta
@@ -663,6 +684,20 @@ const D = [
     "muna.jpg",
     "Tradicional infusión andina de muña.",
   ],
+  [
+    "Bebidas_Calientes",
+    "Milo con Leche",
+    "S/ 8",
+    "milo-con-leche.jpg",
+    "Deliciosa bebida de Milo preparada con leche, ideal para disfrutar caliente.",
+  ],
+  [
+    "Bebidas_Calientes",
+    "Milo con Agua",
+    "S/ 4",
+    "milo-con-agua.jpg",
+    "Bebida de Milo preparada con agua caliente, de sabor a chocolate.",
+  ],
 
   // Tragos
   [
@@ -811,6 +846,41 @@ const D = [
     "S/ 22",
     "naranjada-litro.jpg",
     "Jugo natural de naranja recién exprimida.",
+  ],
+  [
+    "Bebidas_Frias",
+    "Limonada Frozen (1 Litro)",
+    "S/ 18",
+    "limonada-frozen.jpg",
+    "Refrescante limonada frozen, preparada con limón y hielo.",
+  ],
+  [
+    "Bebidas_Frias",
+    "Limonada Frozen (500 ml)",
+    "S/ 10",
+    "limonada-frozen.jpg",
+    "Refrescante limonada frozen, preparada con limón y hielo.",
+  ],
+  [
+    "Bebidas_Frias",
+    "Maracuyá Frozen (1 Litro)",
+    "S/ 20",
+    "maracuya-frozen.jpg",
+    "Deliciosa bebida frozen de maracuyá, con un toque tropical y refrescante.",
+  ],
+  [
+    "Bebidas_Frias",
+    "Maracuyá Frozen (500 ml)",
+    "S/ 10",
+    "maracuya-frozen.jpg",
+    "Deliciosa bebida frozen de maracuyá, con un toque tropical y refrescante.",
+  ],
+  [
+    "Bebidas_Frias",
+    "Chicha Morada (500 ml)",
+    "S/ 8",
+    "chicha-morada.jpg",
+    "Tradicional refresco peruano preparado a base de maíz morado y frutas.",
   ],
 
   // Cervezas
