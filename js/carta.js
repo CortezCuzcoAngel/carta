@@ -34,7 +34,8 @@
     ["recuadro", "", "Bebidas frías", "Bebidas_frias"],
     ["franja", "", "Postres", "Postres"],
     ["columnas", "Para brindar", "Tragos", "Tragos"],
-    ["recuadro", "", "Cervezas", "Cervezas"],
+    ["marcas", "Bien heladas", "Cervezas", "Cervezas"],
+    ["marcas", "Para la sed", "Aguas y gaseosas", "Aguas_y_gaseosas"],
     ["franja", "", "Vinos y espumantes", "Vinos", "Espumantes"],
     ["columnas", "Piscos", "Y whisky", "Piscos", "Whisky"],
   ];
@@ -132,6 +133,42 @@
     franja(a, b, cats) {
       const fs = fotosDe(cats);
       return `<div class="franja${fs.length ? "" : " sola"}"><h2 class="lado">${esc(b)}</h2><div class="caja">${cats.flatMap(de).map(plato).join("")}</div>${fs.length ? `<div class="lat">${fs.map((f) => foto(f)).join("")}</div>` : ""}</div>`;
+    },
+    marcas(a, b, cats) {
+      // Junta las cervezas de la misma marca
+            const MARCAS = [
+              "Cristal",
+              "Pilsen Trujillo",
+              "Pilsen Callao",
+              "Cusqueña",
+              "Corona",
+              "Heineken",
+              "Agua",
+              "Inca Kola",
+              "Coca Cola",
+              "Fanta",
+              "Sprite",
+              "Frugos",
+            ];
+      const grupos = new Map();
+      for (const p of de(cats[0])) {
+        const marca =
+          MARCAS.find((m) => p.nombre.startsWith(m)) ||
+          p.nombre.split(/\s+\d/)[0];
+        if (!grupos.has(marca)) grupos.set(marca, []);
+        grupos
+          .get(marca)
+          .push([p.nombre.slice(marca.length).trim() || "Unidad", p]);
+      }
+      return (
+        titulo(a, b) +
+        `<div class="marcas">${[...grupos]
+          .map(
+            ([m, l]) =>
+              `<div class="marca-c"><h3>${esc(m)}</h3>${l.map(([t, p]) => `<p id="p${p.id}"><span>${esc(t)}${p.desc ? `<small>${esc(p.desc)}</small>` : ""}</span>${monto(p.precio)}</p>`).join("")}</div>`,
+          )
+          .join("")}</div>`
+      );
     },
     recuadro(a, b, cats) {
       const fila = (p) =>

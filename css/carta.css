@@ -89,3 +89,13 @@ dialog::backdrop { background: #000a; }
 #indice strong { white-space: nowrap; }
 :focus-visible { outline: 3px solid var(--verde-agua); outline-offset: 2px; }
 @media (max-width: 330px) { .cols { grid-template-columns: 1fr; } .cols > div, .cols > div + div { padding: 0; border: 0; } }
+/* Cervezas por marca */
+.marcas { columns: 2; column-gap: calc(24 * var(--u)); column-rule: 1px dashed #f3d38a88; padding: 0 calc(16 * var(--u)) calc(10 * var(--u)); }
+.marca-c { break-inside: avoid; padding-bottom: calc(16 * var(--u)); }
+.marca-c h3 { font: 400 calc(21 * var(--u))/1.1 var(--titulo); color: var(--paja); text-transform: uppercase; margin-bottom: calc(3 * var(--u)); }
+.marca-c p { display: flex; justify-content: space-between; align-items: center; gap: calc(6 * var(--u)); padding: calc(4 * var(--u)) 0; }
+.marca-c em { flex: none; font-size: calc(20 * var(--u)); line-height: 1; }
+
+/* Precios alineados en los recuadros amarillos */
+.recuadro strong { flex: none; }
+.marca-c small { display: block; font-size: calc(12 * var(--u)); opacity: .85; }
