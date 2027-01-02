@@ -349,7 +349,7 @@ const D = [
   [
     "Platos_Tipicos",
     "Cecina Shilpida",
-    "S/ 30",
+    "S/ 32",
     "cecina-shilpida.jpg",
     "Tradicional cecina cajamarquina acompañada de mote y salsa criolla.",
   ],
