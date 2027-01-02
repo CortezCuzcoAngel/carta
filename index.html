@@ -1,66 +1,39 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Carta virtual — Sumaq Wasi</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/carta.css">
-<link rel="icon" href="images/logo.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta virtual | Sumaq Wasi</title>
+  <meta name="description" content="Carta virtual de Sumaq Wasi, restaurante cajamarquino en Baños del Inca.">
+  <meta name="theme-color" content="#481322">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sumaq Wasi">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="images/carta/icono-192.png">
+  <link rel="apple-touch-icon" href="images/carta/icono-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid&family=Mulish:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/carta.css">
 </head>
 <body>
-<main class="carta">
+  <main id="carta"></main>
 
-  <div class="carta-barra" id="barra">
-    <div class="container">
-      <div class="herramientas">
-        <div class="buscador">
-          <input type="search" id="buscador" placeholder="Buscar un plato…" aria-label="Buscar un plato" autocomplete="off">
-          <button type="button" id="limpiar" class="limpiar" aria-label="Borrar búsqueda" hidden>✕</button>
-        </div>
-        <select id="orden" aria-label="Ordenar platos">
-          <option value="carta">Orden de la carta</option>
-          <option value="asc">Precio: menor a mayor</option>
-          <option value="desc">Precio: mayor a menor</option>
-        </select>
-      </div>
+  <button type="button" class="flota secciones" id="abrir">Secciones</button>
+  <a class="flota wsp" id="wsp" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" hidden>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 4A12 12 0 0 0 5.700 22.200L4 28l6-1.600A12 12 0 1 0 16 4Z"/><path fill="#1faa53" d="M12.200 10c-.5 0-1.700.8-1.700 2.600 0 3.600 5 8.900 9 8.900 1.600 0 2.700-1.100 2.700-2.300 0-.4-.1-.6-.5-.8l-2.400-1.200c-.4-.2-.7-.1-.9.200l-1 1.200c-1.700-.6-3.300-2.100-4.100-3.800l.9-1.100c.2-.3.200-.5.100-.8l-1.100-2.400c-.2-.4-.5-.5-1-.5Z"/></svg>
+  </a>
 
-      <div class="filtro-fila" id="filtro-grupos" role="group" aria-label="Grupos de la carta"></div>
-      <div class="filtro-sep"></div>
-      <div class="filtro-fila" id="filtro-cats" role="group" aria-label="Categorías"></div>
-      <button type="button" class="ver-mas" id="ver-mas" aria-expanded="false" aria-controls="panel-cats" hidden>Ver más ▾</button>
-      <div class="panel-cats" id="panel-cats" role="group" aria-label="Todas las categorías" hidden></div>
+  <dialog id="menu" aria-label="Secciones de la carta">
+    <div class="menu-top">
+      <input type="search" id="buscar" placeholder="Buscar un plato" aria-label="Buscar un plato" autocomplete="off">
+      <button type="button" id="cerrar">Cerrar</button>
     </div>
-  </div>
+    <div id="indice"></div>
+  </dialog>
 
-  <section class="carta-lista">
-    <div class="container">
-      <p class="carta-contador" id="contador" aria-live="polite"></p>
-      <div id="lista"></div>
-    </div>
-  </section>
-
-</main>
-
-<button type="button" class="arriba" id="arriba" aria-label="Volver arriba">↑</button>
-
-<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Detalle del plato">
-  <button type="button" class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar">✕</button>
-  <button type="button" class="visor-nav ant" id="visor-ant" aria-label="Plato anterior">‹</button>
-  <figure>
-    <img id="visor-img" src="" alt="">
-    <figcaption>
-      <small id="visor-cat"></small>
-      <div class="visor-linea"><span id="visor-nombre"></span><strong id="visor-precio"></strong></div>
-      <p id="visor-desc"></p>
-    </figcaption>
-  </figure>
-  <button type="button" class="visor-nav sig" id="visor-sig" aria-label="Plato siguiente">›</button>
-</div>
-
-<script src="js/platos.js"></script>
-<script src="js/carta.js" defer></script>
+  <script src="js/platos.js"></script>
+  <script src="js/carta.js"></script>
 </body>
 </html>

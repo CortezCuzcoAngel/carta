@@ -1,0 +1,14 @@
+{
+  "name": "Carta Sumaq Wasi",
+  "short_name": "Sumaq Wasi",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#481322",
+  "theme_color": "#481322",
+  "icons": [
+    { "src": "images/carta/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/carta/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
