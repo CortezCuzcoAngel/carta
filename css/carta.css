@@ -99,3 +99,7 @@ dialog::backdrop { background: #000a; }
 /* Precios alineados en los recuadros amarillos */
 .recuadro strong { flex: none; }
 .marca-c small { display: block; font-size: calc(12 * var(--u)); opacity: .85; }
+/* Portada: plato de cuy con aro dorado */
+.fuente { height: auto; margin-top: calc(18 * var(--u)); padding: calc(14 * var(--u)) 0 calc(22 * var(--u)); }
+.fuente::before { left: 50%; top: 50%; width: calc(284 * var(--u)); height: calc(284 * var(--u)); transform: translate(-50%, -51%); border: 2px solid var(--paja); outline: 1px solid #f3d38a66; outline-offset: calc(7 * var(--u)); background: radial-gradient(#d98a5a55, transparent 70%); box-shadow: none; }
+.fuente img { position: relative; left: 0; top: 0; width: calc(366 * var(--u)); height: auto; margin: auto; transform: none; filter: drop-shadow(0 calc(14 * var(--u)) calc(12 * var(--u)) #000a); }

@@ -13,7 +13,7 @@ const NEGOCIO = {
 const FOTOS = {
   Portada: [
     {
-      img: "images/carta/cuy-entero.webp",
+      img: "images/carta/cuy-portada.webp",
       pie: "Cuy frito entero",
     },
   ],
